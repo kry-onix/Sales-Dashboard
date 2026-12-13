@@ -8,4 +8,4 @@ Power BI dashboard on the Financial Sample Data.
   - Enterprise segment is in loss
 
 
-! [Dashboard](Dashboard.png)
+![Dashboard](Dashboard.png)
